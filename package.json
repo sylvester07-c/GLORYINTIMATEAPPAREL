@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "meta": "^0.0.6",
+    "path": "^0.12.7",
+    "tailwind-variants": "^1.0.0",
+    "url": "^0.11.4"
+  }
+}
